@@ -144,4 +144,4 @@ def _services_stopped(names):
         yield
     finally:
         for n in reversed(stopped):
-            _run_quiet(["net", "start", n"])
+            _run_quiet(["net", "start", n])
